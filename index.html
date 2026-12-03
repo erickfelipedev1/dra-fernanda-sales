@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dra. Fernanda Sales · Ortodontia</title>
-<meta name="description" content="Dra. Maria Fernanda Sales, cirurgiã-dentista especialista em Ortodontia e Invisalign Doctor. Ortodontia, Invisalign, lentes em resina e harmonização orofacial para adultos e crianças em Santos e São Vicente.">
-<meta name="theme-color" content="#1d2740">
+<title>Dra. Maria Fernanda Sales · Ortodontia</title>
+<meta name="description" content="Dra. Maria Fernanda Sales, cirurgiã-dentista especialista em Ortodontia e Invisalign Doctor. Ortodontia, Invisalign, lentes em resina e harmonização orofacial em Santos e São Vicente.">
+<meta name="theme-color" content="#0c1222">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/dra-fernanda.jpg">
 <link rel="stylesheet" href="css/site.css">
 <script>
@@ -18,220 +18,195 @@
 </head>
 <body>
 
-<div class="progress" id="progress" aria-hidden="true"><span></span></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 <div class="cue-cursor" id="cueCursor" aria-hidden="true"></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
-  <symbol id="logo" viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M2.5 4.5C2.5 2.6 3.6 1.5 5.5 1.5H9.6L12 4.2l2.4-2.7h4.1c1.9 0 3 1.1 3 3V28.5L12 19.6 2.5 28.5Z"/><path d="M2.5 11.5 21.5 28.5M21.5 11.5 2.5 28.5"/></symbol>
-  <symbol id="i-aligner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c0-2 1.5-3 3-3s2 .8 3 .8S10.5 6 12 6s2 .8 3 .8S16.5 6 18 6s3 1 3 3c0 4-2 9-4.5 9-1.6 0-1.7-3-4.5-3s-2.9 3-4.5 3C5 18 3 13 3 9Z"/><path d="M5 9.5c0 3 1.2 6 2.5 6M19 9.5c0 3-1.2 6-2.5 6"/></symbol>
-  <symbol id="i-brace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="5" height="10" rx="2"/><rect x="9.5" y="7" width="5" height="10" rx="2"/><rect x="16.5" y="7" width="5" height="10" rx="2"/><path d="M2 12h20"/></symbol>
-  <symbol id="i-kid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 8 .4 3 1 4.5 2.2 4.5 1.7 0 1.5-5 4.8-5s3.1 5 4.8 5c1.2 0 1.8-1.5 2.2-4.5.5-3.5 2-5 2-8 0-2.5-1.5-4.5-4-4.5-2 0-3 1-5 1s-3-1-5-1Z"/><path d="M9.5 9.5h.01M14.5 9.5h.01M10 12c1.2 1 2.8 1 4 0"/></symbol>
-  <symbol id="i-veneer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12c1 0 1.5.6 1.5 1.5 0 6-1.5 16.5-7.5 16.5S4.5 10.5 4.5 4.5C4.5 3.6 5 3 6 3Z"/><path d="M8 6.5c.5 3 1.5 6 3 8"/><path d="M19 2l1 1M21 5h1"/></symbol>
-  <symbol id="i-face" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c4.4 0 7 3.2 7 7.8 0 5.6-3.5 11.2-7 11.2s-7-5.6-7-11.2c0-4.6 2.6-7.8 7-7.8Z"/><path d="M9 10h.01M15 10h.01M9.5 15.5c1.5 1 3.5 1 5 0M12 11v2"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6l-8-3Z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></symbol>
-  <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7.5L12 19l5 2.5-1.5-7.5"/></symbol>
-  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="10" r="2.5"/><path d="M17 14.5c2.7.2 4.5 2.2 4.5 5"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12Z"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
-  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 6v12M6 12h12"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-  <symbol id="i-sunset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M17 18a5 5 0 0 0-10 0M12 3v6M4.2 10.2l1.4 1.4M2 18h2M20 18h2M18.4 11.6l1.4-1.4M22 22H2M8 6l4 3 4-3"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="logo" viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"><path d="M2.5 4.5C2.5 2.6 3.6 1.5 5.5 1.5H9.6L12 4.2l2.4-2.7h4.1c1.9 0 3 1.1 3 3V28.5L12 19.6 2.5 28.5Z"/><path d="M2.5 11.5 21.5 28.5M21.5 11.5 2.5 28.5"/></symbol>
+  <symbol id="i-aligner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c0-2 1.5-3 3-3s2 .8 3 .8S10.5 6 12 6s2 .8 3 .8S16.5 6 18 6s3 1 3 3c0 4-2 9-4.5 9-1.6 0-1.7-3-4.5-3s-2.9 3-4.5 3C5 18 3 13 3 9Z"/><path d="M5 9.5c0 3 1.2 6 2.5 6M19 9.5c0 3-1.2 6-2.5 6"/></symbol>
+  <symbol id="i-brace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="5" height="10" rx="2"/><rect x="9.5" y="7" width="5" height="10" rx="2"/><rect x="16.5" y="7" width="5" height="10" rx="2"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-kid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 8 .4 3 1 4.5 2.2 4.5 1.7 0 1.5-5 4.8-5s3.1 5 4.8 5c1.2 0 1.8-1.5 2.2-4.5.5-3.5 2-5 2-8 0-2.5-1.5-4.5-4-4.5-2 0-3 1-5 1s-3-1-5-1Z"/><path d="M9.5 9.5h.01M14.5 9.5h.01M10 12c1.2 1 2.8 1 4 0"/></symbol>
+  <symbol id="i-veneer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12c1 0 1.5.6 1.5 1.5 0 6-1.5 16.5-7.5 16.5S4.5 10.5 4.5 4.5C4.5 3.6 5 3 6 3Z"/><path d="M8 6.5c.5 3 1.5 6 3 8"/><path d="M19 2l1 1M21 5h1"/></symbol>
+  <symbol id="i-face" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c4.4 0 7 3.2 7 7.8 0 5.6-3.5 11.2-7 11.2s-7-5.6-7-11.2c0-4.6 2.6-7.8 7-7.8Z"/><path d="M9 10h.01M15 10h.01M9.5 15.5c1.5 1 3.5 1 5 0M12 11v2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6l-8-3Z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></symbol>
+  <symbol id="i-diamond" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9Z"/><path d="M2 9h20M9 3 7.5 9 12 21l4.5-12L15 3"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 13l3-3 3 2 5-5"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2.6 0-4 2.2-4 4.8 0 3 1.6 4.6 2.1 8.3.4 3 1 4.9 2.2 4.9 1.8 0 1.6-5.3 4.7-5.3s2.9 5.3 4.7 5.3c1.2 0 1.8-1.9 2.2-4.9.5-3.7 2.1-5.3 2.1-8.3C21 5.2 19.6 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z"/><path d="M5 19 13 11"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><circle cx="12" cy="15" r="2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M12 6v12M6 12h12"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-sunset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M17 18a5 5 0 0 0-10 0M12 3v6M4.2 10.2l1.4 1.4M2 18h2M20 18h2M18.4 11.6l1.4-1.4M22 22H2M8 6l4 3 4-3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12Z"/></symbol>
   <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5Z"/></symbol>
   <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.6 6.6 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3Zm0 23.3c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.2 10 10 5.3 16 5.3S26.8 10 26.8 15.8 22 26.3 16 26.3Zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></symbol>
  </defs>
 </svg>
 
 <header class="site-header" id="header">
  <div class="nav">
-  <a href="#inicio" class="logo" aria-label="Fernanda Sales, Ortodontia e Invisalign, início"><svg><use href="#logo"/></svg><span><b>FERNANDA SALES</b><small>ORTODONTIA E INVISALIGN</small></span></a>
+  <a href="#inicio" class="logo" aria-label="Dra. Maria Fernanda Sales, início"><svg><use href="#logo"/></svg><span>DRA. MARIA FERNANDA<br>SALES</span></a>
   <nav class="links" aria-label="Seções">
-   <a href="#tratamentos" class="ul">Tratamentos</a><a href="#invisalign" class="ul">Invisalign</a><a href="#sobre" class="ul">Sobre</a><a href="#resultados" class="ul">Resultados</a><a href="#experiencia" class="ul">Atendimento</a><a href="#duvidas" class="ul">Dúvidas</a>
+   <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#resultados">Resultados</a><a href="#conteudos">Conteúdos</a><a href="#localizacao">Localização</a>
   </nav>
-  <a class="btn r sm wa-link" href="#agendar" data-magnetic><svg><use href="#i-wa"/></svg><span>Agendar avaliação</span></a>
+  <button class="btn gold sm" type="button" data-book data-magnetic><span>Agendar avaliação</span><svg class="arr"><use href="#i-arrow"/></svg></button>
   <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
  </div>
 </header>
 
 <div class="mnav" id="mnav" hidden>
  <nav aria-label="Menu">
-  <a href="#tratamentos">Tratamentos</a><a href="#invisalign">Invisalign</a><a href="#sobre">Sobre a Dra.</a><a href="#resultados">Resultados</a><a href="#experiencia">Atendimento</a><a href="#agendar">Agendar</a><a href="#duvidas">Dúvidas</a>
+  <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#resultados">Resultados</a><a href="#conteudos">Conteúdos</a><a href="#localizacao">Localização</a>
  </nav>
- <div class="mnav-foot"><a class="btn r wa-link" href="#agendar"><svg><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a><span>CRO/SP 113.099 · Santos e São Vicente</span></div>
+ <div class="mnav-foot"><button class="btn gold" type="button" data-book><span>Agendar avaliação</span><svg class="arr"><use href="#i-arrow"/></svg></button><span>CRO/SP 113.099 · Santos e São Vicente</span></div>
 </div>
 
-<main>
+<main class="flow">
+
 <!-- HERO -->
 <section class="hero" id="inicio">
- <svg class="hero-mono" aria-hidden="true"><use href="#logo"/></svg>
+ <div class="hero-photo" aria-hidden="false">
+  <img src="img/dra-fernanda.jpg" alt="Dra. Maria Fernanda Sales sorrindo em seu consultório" width="708" height="708" fetchpriority="high">
+ </div>
+ <svg class="curve c-hero1" viewBox="0 0 600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 40C120 150 210 330 600 390" pathLength="1"/></svg>
+ <svg class="curve c-hero2" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 190C220 190 330 40 610 10" pathLength="1"/></svg>
  <div class="hero-in">
-  <div class="hero-txt">
-   <p class="kick light" data-hero>Santos e São Vicente</p>
-   <h1 id="heroTitle">Seu sorriso planejado com <em>olhar individual.</em></h1>
-   <p class="lead light" data-hero>Ortodontia, Invisalign, lentes em resina e harmonização orofacial com a Dra. Maria Fernanda Sales. Cada tratamento começa por entender a sua mordida, a sua face e o que realmente incomoda você.</p>
-   <div class="cta" data-hero>
-    <a class="btn r wa-link" href="#agendar" data-magnetic><svg><use href="#i-wa"/></svg><span>Agendar avaliação</span></a>
-    <a class="btn g" href="#tratamentos" data-magnetic><span>Ver tratamentos</span><svg class="arr"><use href="#i-arrow"/></svg></a>
-   </div>
-   <ul class="creds" data-hero-group>
-    <li><svg><use href="#i-award"/></svg><span><b>Especialista em Ortodontia</b><small>Cirurgiã-dentista</small></span></li>
-    <li><svg><use href="#i-aligner"/></svg><span><b>Invisalign Doctor</b><small>Alinhadores transparentes</small></span></li>
-    <li><svg><use href="#i-users"/></svg><span><b>Adultos e crianças</b><small>CRO/SP 113.099</small></span></li>
-   </ul>
+  <p class="eyebrow" data-hero>Ortodontia, Invisalign e harmonização</p>
+  <h1 id="heroTitle">Seu sorriso planejado com <em>olhar individual.</em></h1>
+  <p class="lead" data-hero>Mais do que estética, um cuidado completo para realçar o que há de mais único em você. Especialista em Ortodontia e Invisalign Doctor, em Santos e São Vicente.</p>
+  <div class="cta" data-hero>
+   <button class="btn gold" type="button" data-book data-magnetic><span>Agendar avaliação</span><svg class="arr"><use href="#i-arrow"/></svg></button>
+   <button class="play-link" type="button" id="openVideo"><span class="pl"><svg><use href="#i-play"/></svg></span>Conheça meu trabalho</button>
   </div>
-  <div class="hero-pic" id="heroPic">
-   <svg class="arch-line" viewBox="0 0 400 480" preserveAspectRatio="none" aria-hidden="true" data-depth="0.35"><path d="M2 478V200C2 90 90 2 200 2s198 88 198 198v278" fill="none" stroke="currentColor" stroke-width="1.2" pathLength="1"/></svg>
-   <div class="arch" data-depth="0.15"><img src="img/dra-fernanda.jpg" alt="Dra. Maria Fernanda Sales sorrindo em seu consultório" width="708" height="708" fetchpriority="high"></div>
-   <div class="tag t1" data-depth="0.6"><span class="ic"><svg><use href="#i-aligner"/></svg></span><span><b>Invisalign Doctor</b><small>planejamento digital</small></span></div>
-   <div class="tag t2" data-depth="0.9"><span class="ic"><svg><use href="#i-award"/></svg></span><span><b>Especialista</b><small>em Ortodontia</small></span></div>
-   <div class="tag t3" data-depth="0.45"><span class="dot"></span><span><b>Agenda aberta</b><small>Santos · São Vicente</small></span></div>
-  </div>
- </div>
- <a class="scroll-cue" href="#numeros" aria-label="Continuar explorando"><span class="cue-line"><i></i></span><span>Role para explorar</span></a>
-</section>
-
-<!-- NÚMEROS -->
-<section class="facts" id="numeros" aria-label="Em números">
- <div class="in facts-in" data-stagger>
-  <div class="fact"><b><span data-count="6">6</span></b><span>tratamentos, da ortodontia à harmonização</span></div>
-  <div class="fact"><b><span data-count="2">2</span></b><span>unidades: Santos e São Vicente</span></div>
-  <div class="fact"><b><span data-count="22">22</span><small>h</small></b><span>de uso diário recomendado do alinhador</span></div>
-  <div class="fact"><b><span data-count="7">7</span><small> anos</small></b><span>idade indicada para a 1ª avaliação ortodôntica</span></div>
+  <a class="scroll-cue" href="#tratamentos" data-hero><span class="mouse"><i></i></span>Role para descobrir</a>
  </div>
 </section>
 
-<!-- TRATAMENTOS -->
-<section class="band" id="tratamentos">
- <div class="in">
-  <div class="head">
-   <div><p class="kick" data-reveal>Tratamentos</p><h2 data-split>Função, saúde e estética <em>no mesmo plano.</em></h2></div>
-   <p class="lead" data-reveal>Escolha um tratamento para ver para quem ele é indicado. Cada indicação parte de uma avaliação completa, nada de protocolo pronto.</p>
+<!-- ESPECIALIDADES -->
+<section class="sec spec" id="tratamentos">
+ <div class="in spec-in">
+  <div class="spec-copy">
+   <p class="eyebrow" data-reveal>Especialidades</p>
+   <h2 data-split>Soluções completas para o <em>seu sorriso</em></h2>
+   <p class="lead" data-reveal>Tratamentos personalizados, do alinhamento dos dentes ao equilíbrio do rosto, com planejamento digital e atendimento humanizado.</p>
+   <a class="tlink" href="#invisalign" data-reveal>Conheça o planejamento<svg class="arr"><use href="#i-arrow"/></svg></a>
   </div>
-  <div class="spec">
-   <div class="spec-grid" id="specGrid" role="list"></div>
-   <aside class="spec-panel" id="specPanel" aria-live="polite">
-    <svg class="sp-bg" aria-hidden="true"><use href="#i-aligner"/></svg>
-    <div class="sp-in" id="specPanelIn"></div>
-   </aside>
+  <div class="spec-rail">
+   <button class="circ" id="specPrev" aria-label="Tratamento anterior"><svg><use href="#i-left"/></svg></button>
+   <div class="spec-track" id="specTrack" tabindex="0" aria-label="Tratamentos. Use as setas para navegar." data-cue="Arraste"></div>
+   <button class="circ" id="specNext" aria-label="Próximo tratamento"><svg><use href="#i-arrow"/></svg></button>
   </div>
  </div>
+ <svg class="curve c-spec" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 20C400 40 700 190 1460 150" pathLength="1"/></svg>
 </section>
 
-<!-- PLANEJAMENTO (INVISALIGN) -->
+<!-- PLANEJAMENTO -->
 <section class="plan" id="invisalign">
  <div class="plan-sticky">
-  <div class="in plan-in">
-   <div class="plan-copy">
-    <p class="kick" data-reveal>Invisalign Doctor</p>
-    <h2 data-split>O planejamento do seu <em>sorriso, etapa por etapa.</em></h2>
-    <ol class="plan-steps" id="planSteps"></ol>
-    <div class="plan-detail" id="planDetail" aria-live="polite"></div>
-    <button class="btn o sm plan-next" id="planNext" type="button"><span>Próxima etapa</span><svg class="arr"><use href="#i-arrow"/></svg></button>
-   </div>
+  <div class="plan-in">
    <div class="plan-fig" id="planFig">
     <svg id="planSvg" viewBox="0 0 560 480" role="img" aria-label="Ilustração animada de uma arcada dentária passando pelas etapas do tratamento com alinhadores">
      <defs>
-      <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6ddd2"/></linearGradient>
-      <linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#d6e3f3" stop-opacity=".2"/></linearGradient>
-      <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c49a86" stop-opacity="0"/><stop offset=".85" stop-color="#e2c3b4" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
-      <radialGradient id="glow"><stop offset="0" stop-color="#e2c3b4" stop-opacity=".55"/><stop offset="1" stop-color="#e2c3b4" stop-opacity="0"/></radialGradient>
-      <clipPath id="figClip"><rect width="560" height="480" rx="28"/></clipPath>
+      <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d2c8"/></linearGradient>
+      <linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe2ff" stop-opacity=".35"/><stop offset="1" stop-color="#9fbfe8" stop-opacity=".12"/></linearGradient>
+      <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e5c9a8" stop-opacity="0"/><stop offset=".85" stop-color="#e5c9a8" stop-opacity=".45"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#e5c9a8" stop-opacity=".45"/><stop offset="1" stop-color="#e5c9a8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="bgGlow" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#2b3d66" stop-opacity=".9"/><stop offset="1" stop-color="#0c1222" stop-opacity="0"/></radialGradient>
      </defs>
-     <g clip-path="url(#figClip)">
-      <rect width="560" height="480" fill="#1d2740"/>
-      <g id="pGrid" opacity=".5"></g>
-      <circle cx="280" cy="270" r="210" fill="#232f4c"/>
-      <circle id="pGlow" cx="280" cy="250" r="220" fill="url(#glow)" opacity="0"/>
-      <path id="pGum" fill="none" stroke="#b9797a" stroke-width="52" stroke-linecap="round" opacity=".5"/>
-      <g id="pGhost" opacity="0"></g>
-      <g id="pTeeth"></g>
-      <g id="pAttach" opacity="0"></g>
-      <g id="pAligner" opacity="0"></g>
-      <g id="pArrows" opacity="0"></g>
-      <g id="pScan" opacity="0"><rect x="-90" y="70" width="90" height="330" fill="url(#scan)"/><rect x="-2" y="64" width="2" height="342" fill="#fff"/><circle cx="-1" cy="64" r="4" fill="#fff"/><circle cx="-1" cy="406" r="4" fill="#fff"/></g>
-      <g id="pBadge" opacity="0" transform="translate(470 74)"><circle r="26" fill="#c49a86"/><path d="m-10 1 7 7 13-14" fill="none" stroke="#1d2740" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-      <text id="pLabel" x="34" y="448" fill="#c9cede" font-family="Raleway, sans-serif" font-size="15" font-weight="600"></text>
-     </g>
+     <rect width="560" height="480" fill="url(#bgGlow)"/>
+     <g id="pWire" fill="none" stroke="#7d9cd0" stroke-opacity=".22"></g>
+     <g id="pRoots" fill="none" stroke="#9fbfe8" stroke-opacity=".35" stroke-linecap="round"></g>
+     <circle id="pGlow" cx="280" cy="250" r="230" fill="url(#glow)" opacity="0"/>
+     <g id="pGhost" opacity="0"></g>
+     <g id="pTeeth"></g>
+     <g id="pAttach" opacity="0"></g>
+     <g id="pAligner" opacity="0"></g>
+     <g id="pArrows" opacity="0"></g>
+     <g id="pScan" opacity="0"><rect x="-90" y="70" width="90" height="330" fill="url(#scan)"/><rect x="-1.5" y="64" width="1.5" height="342" fill="#fff"/></g>
+     <g id="pBadge" opacity="0" transform="translate(478 70)"><circle r="24" fill="none" stroke="#e5c9a8" stroke-width="1.5"/><path d="m-9 1 6 6 12-13" fill="none" stroke="#e5c9a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
     </svg>
     <div class="hotspots" id="hotspots"></div>
-    <div class="pop" id="pop" role="dialog" aria-modal="false" hidden><button class="pop-x" id="popX" aria-label="Fechar explicação"><svg><use href="#i-close"/></svg></button><b id="popT"></b><p id="popD"></p></div>
+    <div class="pop" id="pop" hidden><button class="pop-x" id="popX" aria-label="Fechar explicação"><svg><use href="#i-close"/></svg></button><b id="popT"></b><p id="popD"></p></div>
+   </div>
+   <div class="plan-copy">
+    <p class="eyebrow" data-reveal>Planejamento personalizado</p>
+    <h2 data-split>Tecnologia e precisão para <em>o seu sorriso.</em></h2>
+    <p class="lead" data-reveal>Como Invisalign Doctor, a Dra. Fernanda planeja digitalmente cada movimento. Role para acompanhar as etapas ou toque nos pontos dourados.</p>
+    <ol class="tl" id="planSteps"></ol>
+    <div class="plan-detail" id="planDetail" aria-live="polite"></div>
    </div>
   </div>
-  <div class="plan-bar" aria-hidden="true"><span id="planBar"></span></div>
  </div>
 </section>
 
-<!-- SOBRE -->
-<section class="band about" id="sobre">
- <span class="about-word" aria-hidden="true">Fernanda</span>
- <div class="in about-in">
-  <figure class="ab-main" data-img-reveal><img src="img/atendimento.jpg" alt="Dra. Fernanda Sales conversando com paciente no consultório" data-parallax="-10"></figure>
-  <div class="ab-cycle" id="abCycle" data-img-reveal>
-   <img class="on" src="img/avaliacao.jpg" alt="Dra. Fernanda Sales realizando avaliação facial">
-   <img src="img/planejamento.jpg" alt="Dra. Fernanda Sales analisando radiografia no tablet">
-   <img src="img/consultorio.jpg" alt="Consultório com vista para a cidade">
-   <div class="ab-dots" role="group" aria-label="Fotos do consultório"></div>
-  </div>
-  <div class="ab-txt">
-   <p class="kick" data-reveal>Sobre a Dra.</p>
-   <h2 data-split>Dra. Maria <em>Fernanda Sales</em></h2>
+<!-- SOBRE + RESULTADOS -->
+<section class="duo">
+ <div class="about" id="sobre">
+  <div class="about-photo"><img src="img/atendimento.jpg" alt="Dra. Maria Fernanda Sales atendendo uma paciente no consultório" data-parallax="-8"></div>
+  <div class="about-txt">
+   <p class="eyebrow dark" data-reveal>Sobre a Dra. Maria Fernanda</p>
+   <h2 data-split>Técnica, cuidado e <em>um olhar humano.</em></h2>
    <p class="quote" id="quote">“Não quero só corrigir o que você vê no espelho. Cuidar da sua mordida e do seu sorriso influencia sua mastigação, sua postura e a sua confiança.”</p>
-   <div data-stagger>
-    <p class="body">Cirurgiã-dentista especialista em Ortodontia e Invisalign Doctor, atende adultos e crianças em Santos e São Vicente.</p>
-    <p class="body">Na harmonização, a avaliação não começa pela pergunta “quanto de produto você quer?”. Começa por observar sua anatomia, sua musculatura, seus movimentos e aquilo que realmente incomoda você.</p>
-   </div>
-   <div class="chips" data-stagger><span>Ortodontia</span><span>Invisalign</span><span>Lentes em resina</span><span>Harmonização orofacial</span><span>Adultos e crianças</span></div>
-   <p class="sig" data-reveal><b>Dra. Maria Fernanda Sales</b>Cirurgiã-dentista · CRO/SP 113.099</p>
+   <p class="body" data-reveal>Cirurgiã-dentista especialista em Ortodontia e Invisalign Doctor, atende adultos e crianças. Na harmonização, a avaliação começa pela sua anatomia, sua musculatura e aquilo que realmente incomoda você.</p>
+   <p class="sig" data-reveal>Dra. Maria Fernanda Sales · CRO/SP 113.099</p>
   </div>
  </div>
-</section>
-
-<!-- RESULTADOS -->
-<section class="band results" id="resultados">
- <div class="in res-in">
-  <div class="res-copy">
-   <p class="kick" data-reveal>Resultado</p>
-   <h2 data-split>Naturalidade que <em>respeita o seu rosto.</em></h2>
-   <p class="lead" data-reveal>Arraste a linha para comparar o antes e o depois imediato de uma harmonização. Produto, quantidade e regiões são definidos para cada paciente.</p>
-   <div class="res-nav" data-reveal>
-    <div class="res-tabs" role="tablist" aria-label="Visualização do resultado">
-     <button role="tab" aria-selected="true" aria-controls="rs0" id="rt0">Comparar</button>
-     <button role="tab" aria-selected="false" aria-controls="rs1" id="rt1">Publicação original</button>
-    </div>
-    <div class="res-arrows"><button class="circ" id="resPrev" aria-label="Visualização anterior"><svg><use href="#i-left"/></svg></button><button class="circ" id="resNext" aria-label="Próxima visualização"><svg><use href="#i-arrow"/></svg></button></div>
-   </div>
-   <p class="note" data-reveal>Imagens de paciente real, publicadas pela Dra. no Instagram. Os resultados variam de pessoa para pessoa.</p>
-  </div>
+ <svg class="duo-curve" viewBox="0 0 120 800" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H70C20 220 110 520 40 800H0Z" fill="#f1e8de"/><path d="M70 0C20 220 110 520 40 800" fill="none" stroke="#c9a27e" stroke-width="1.2" pathLength="1" class="draw"/></svg>
+ <div class="results" id="resultados">
+  <p class="eyebrow" data-reveal>Resultados reais</p>
+  <h2 data-split>Transformações <em>que inspiram.</em></h2>
   <div class="res-stage" data-img-reveal>
    <div class="res-track" id="resTrack">
-    <div class="res-slide" id="rs0" role="tabpanel" aria-labelledby="rt0">
+    <div class="res-slide" id="rs0" role="group" aria-label="Comparar antes e depois">
      <div class="cmp" id="cmp" data-cue="Arraste">
       <img src="img/depois.jpg" alt="Depois imediato da harmonização" draggable="false">
       <div class="cmp-top"><img src="img/antes.jpg" alt="Antes da harmonização" draggable="false"></div>
       <span class="lb l1">Antes</span><span class="lb l2">Depois imediato</span>
-      <div class="cmp-handle" id="cmpHandle" role="slider" tabindex="0" aria-label="Comparar antes e depois" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% antes"><span class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+      <div class="cmp-handle" id="cmpHandle" role="slider" tabindex="0" aria-label="Comparar antes e depois" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="knob"><svg><use href="#i-plus"/></svg></span></div>
      </div>
     </div>
-    <div class="res-slide" id="rs1" role="tabpanel" aria-labelledby="rt1">
+    <div class="res-slide" id="rs1" role="group" aria-label="Publicação original">
      <img class="res-orig" src="img/antes-depois-post.jpg" alt="Publicação original com antes e depois imediato de harmonização orofacial">
     </div>
    </div>
+   <button class="circ res-prev" id="resPrev" aria-label="Visualização anterior"><svg><use href="#i-left"/></svg></button>
+   <button class="circ res-next" id="resNext" aria-label="Próxima visualização"><svg><use href="#i-arrow"/></svg></button>
+  </div>
+  <div class="res-meta">
+   <div class="dots" id="resDots" role="tablist" aria-label="Visualização do resultado"></div>
+   <p class="note">Harmonização orofacial · paciente real, publicado pela Dra. Resultados variam de pessoa para pessoa.</p>
   </div>
  </div>
 </section>
 
+<!-- DIFERENCIAIS -->
+<section class="sec diff" id="diferenciais">
+ <div class="diff-photo" aria-hidden="true"><img src="img/consultorio.jpg" alt="" data-parallax="-10"></div>
+ <div class="in diff-in">
+  <div class="diff-copy"><p class="eyebrow" data-reveal>Diferenciais</p><h2 data-split>Uma experiência completa <em>e exclusiva.</em></h2></div>
+  <ul class="diff-list" data-stagger>
+   <li><svg><use href="#i-diamond"/></svg><b>Atendimento personalizado</b><span>Consulta com tempo para ouvir você.</span></li>
+   <li><svg><use href="#i-screen"/></svg><b>Planejamento digital</b><span>Movimentos simulados antes de começar.</span></li>
+   <li><svg><use href="#i-tooth"/></svg><b>Ambiente acolhedor</b><span>Consultório moderno com vista para a cidade.</span></li>
+   <li><svg><use href="#i-leaf"/></svg><b>Resultados naturais</b><span>Indicação a partir da sua anatomia.</span></li>
+   <li><svg><use href="#i-cal"/></svg><b>Acompanhamento contínuo</b><span>Retornos programados e contato direto.</span></li>
+  </ul>
+ </div>
+</section>
+
 <!-- EXPERIÊNCIA -->
-<section class="xp" id="experiencia">
+<section class="sec xp" id="experiencia">
  <div class="in">
-  <div class="xp-head"><p class="kick light" data-reveal>A experiência</p><h2 data-split>Um atendimento que <em>repara em você.</em></h2></div>
+  <div class="xp-head"><p class="eyebrow" data-reveal>A experiência</p><h2 data-split>Um atendimento que <em>repara em você.</em></h2></div>
   <div class="xp-grid">
    <div class="xp-media">
     <div class="xp-frame" id="xpFrame">
@@ -240,9 +215,8 @@
      <img class="xp-l" src="img/planejamento.jpg" alt="Análise da radiografia para o planejamento">
      <video class="xp-l" id="xpVid" src="img/clinica.mp4" poster="img/procedimento.jpg" muted loop playsinline preload="none" aria-label="Vídeo de atendimentos no consultório"></video>
      <button class="xp-play" id="xpPlay" aria-label="Pausar vídeo" hidden><svg><use href="#i-pause"/></svg></button>
-     <span class="xp-count" aria-hidden="true"><b id="xpNum">1</b> / 4</span>
+     <span class="xp-count" aria-hidden="true"><b id="xpNum">01</b> / 04</span>
     </div>
-    <div class="xp-prog" aria-hidden="true"><span id="xpBar"></span></div>
    </div>
    <ol class="xp-steps" id="xpSteps">
     <li class="xp-step on"><span class="xp-k">Etapa 1</span><h3>Acolhimento</h3><p>Do primeiro contato pelo WhatsApp à chegada ao consultório, o atendimento começa com tempo e atenção.</p></li>
@@ -250,103 +224,38 @@
     <li class="xp-step"><span class="xp-k">Etapa 3</span><h3>Planejamento</h3><p>Exames e registros viram um plano claro, explicado etapa por etapa, com as opções de tratamento.</p></li>
     <li class="xp-step"><span class="xp-k">Etapa 4</span><h3>Tratamento e acompanhamento</h3><p>Procedimentos feitos com cuidado e retornos programados, com contato direto para tirar dúvidas.</p></li>
    </ol>
+   <div class="xp-prog" aria-hidden="true"><span id="xpBar"></span></div>
   </div>
  </div>
 </section>
 
-<!-- CONTEÚDOS -->
-<section class="band" id="conteudos">
- <div class="in">
-  <div class="car-head">
-   <div><p class="kick" data-reveal>No Instagram</p><h2 data-split>Conteúdo para cuidar <em>do seu sorriso.</em></h2></div>
+<!-- CONTEÚDOS + CTA -->
+<section class="sec content" id="conteudos">
+ <svg class="curve c-content" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 170C380 200 760 10 1460 40" pathLength="1"/></svg>
+ <div class="in content-in">
+  <div class="content-copy">
+   <p class="eyebrow" data-reveal>Conteúdos</p>
+   <h2 data-split>Cuidados, dicas e <em>novidades</em> para você</h2>
+   <a class="tlink" href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener" data-reveal>Acompanhe no Instagram<svg class="arr"><use href="#i-arrow"/></svg></a>
    <div class="car-ctrl" data-reveal><button class="circ" id="carPrev" aria-label="Conteúdo anterior"><svg><use href="#i-left"/></svg></button><button class="circ" id="carNext" aria-label="Próximo conteúdo"><svg><use href="#i-arrow"/></svg></button></div>
   </div>
- </div>
- <div class="car" id="car" tabindex="0" aria-label="Publicações do Instagram. Use as setas do teclado para navegar." data-cue="Arraste"></div>
- <div class="in car-foot">
-  <div class="car-bar" aria-hidden="true"><span id="carBar"></span></div>
-  <a class="btn o" href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener" data-magnetic><svg><use href="#i-ig"/></svg><span>Seguir @dra_fernandasales</span></a>
- </div>
-</section>
-
-<!-- AGENDAMENTO -->
-<section class="band book" id="agendar">
- <div class="in bk">
-  <div class="bk-copy">
-   <p class="kick" data-reveal>Agendamento</p>
-   <h2 data-split>Agende sua <em>avaliação.</em></h2>
-   <p class="lead" data-reveal>Três passos rápidos. Sua mensagem chega pronta no WhatsApp da Dra. Fernanda para confirmar o melhor horário.</p>
-   <div class="contact" data-stagger>
-    <a class="wa-link" href="#agendar"><svg><use href="#i-chat"/></svg><span><b>(13) 99114-2775</b><small>WhatsApp</small></span></a>
-    <a href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span><b>@dra_fernandasales</b><small>Instagram</small></span></a>
-    <a href="#unidades"><svg><use href="#i-pin"/></svg><span><b>Santos e São Vicente</b><small>Praiamar Corporate e Helbor SV</small></span></a>
-   </div>
+  <div class="car-wrap">
+   <div class="car" id="car" tabindex="0" aria-label="Publicações do Instagram. Use as setas do teclado para navegar." data-cue="Arraste"></div>
+   <div class="car-bar" aria-hidden="true"><span id="carBar"></span></div>
   </div>
-  <form class="wiz" id="wiz" novalidate data-reveal>
-   <ol class="wiz-steps" aria-label="Etapas do agendamento">
-    <li class="on" data-s="0"><span>1</span>Tratamento</li><li data-s="1"><span>2</span>Unidade</li><li data-s="2"><span>3</span>Seus dados</li>
-   </ol>
-   <div class="wiz-body" id="wizBody">
-    <fieldset class="wiz-pane on" data-p="0">
-     <legend class="sr">Passo 1 de 3: tratamento</legend>
-     <p class="wiz-q">A consulta é para</p>
-     <div class="seg">
-      <input type="radio" name="quem" id="q1" value="mim" checked><label for="q1">Para mim</label>
-      <input type="radio" name="quem" id="q2" value="meu filho(a)"><label for="q2">Para meu filho(a)</label>
-     </div>
-     <p class="wiz-q">Qual tratamento interessa?</p>
-     <div class="opts" id="tratOpts"></div>
-     <p class="wiz-err" id="err0" role="alert"></p>
-    </fieldset>
-    <fieldset class="wiz-pane" data-p="1">
-     <legend class="sr">Passo 2 de 3: unidade e período</legend>
-     <p class="wiz-q">Qual unidade fica melhor?</p>
-     <div class="opts two">
-      <input type="radio" name="uni" id="u1" value="Santos (Praiamar Corporate)"><label for="u1" class="opt"><svg><use href="#i-pin"/></svg><span><b>Santos</b><small>Praiamar Corporate</small></span></label>
-      <input type="radio" name="uni" id="u2" value="São Vicente (Helbor SV)"><label for="u2" class="opt"><svg><use href="#i-pin"/></svg><span><b>São Vicente</b><small>Helbor SV</small></span></label>
-      <input type="radio" name="uni" id="u3" value="Qualquer uma"><label for="u3" class="opt wide"><svg><use href="#i-check"/></svg><span><b>Qualquer uma</b><small>a que tiver horário antes</small></span></label>
-     </div>
-     <p class="wiz-q">Melhor período</p>
-     <div class="opts three">
-      <input type="radio" name="per" id="p1" value="manhã"><label for="p1" class="opt sm"><svg><use href="#i-sun"/></svg><b>Manhã</b></label>
-      <input type="radio" name="per" id="p2" value="tarde"><label for="p2" class="opt sm"><svg><use href="#i-sunset"/></svg><b>Tarde</b></label>
-      <input type="radio" name="per" id="p3" value="qualquer horário"><label for="p3" class="opt sm"><svg><use href="#i-clock"/></svg><b>Tanto faz</b></label>
-     </div>
-     <p class="wiz-err" id="err1" role="alert"></p>
-    </fieldset>
-    <fieldset class="wiz-pane" data-p="2">
-     <legend class="sr">Passo 3 de 3: seus dados</legend>
-     <div class="fl"><input type="text" id="nome" autocomplete="name" placeholder=" " required minlength="2"><label for="nome">Seu nome</label><svg class="ok"><use href="#i-check"/></svg></div>
-     <div class="fl"><textarea id="msg" placeholder=" " rows="3"></textarea><label for="msg">Algo que queira contar? (opcional)</label></div>
-     <div class="sum" id="sum"></div>
-     <p class="wiz-err" id="err2" role="alert"></p>
-    </fieldset>
-   </div>
-   <div class="wiz-foot">
-    <button type="button" class="btn o sm" id="wizBack" hidden><svg class="arr l"><use href="#i-left"/></svg><span>Voltar</span></button>
-    <button type="button" class="btn n" id="wizNext"><span>Continuar</span><svg class="arr"><use href="#i-arrow"/></svg></button>
-    <a class="btn wa" id="wizSend" href="#agendar" target="_blank" rel="noopener" hidden><svg><use href="#i-wa"/></svg><span>Enviar pelo WhatsApp</span></a>
-   </div>
-   <p class="priv">Você revisa a mensagem no WhatsApp antes de enviar.</p>
-  </form>
- </div>
-</section>
-
-<!-- UNIDADES -->
-<section class="band" id="unidades">
- <div class="in">
-  <div class="head"><div><p class="kick" data-reveal>Unidades</p><h2 data-split>Onde <em>atendo.</em></h2></div><p class="lead" data-reveal>Duas unidades na Baixada Santista. Escolha a mais próxima de você no agendamento.</p></div>
-  <div class="units" data-stagger>
-   <a class="unit" href="https://www.google.com/maps/search/?api=1&query=Praiamar+Corporate+Santos+SP" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><b>Santos</b><small>Praiamar Corporate</small></span><span class="go">Ver no mapa<svg class="arr"><use href="#i-arrow"/></svg></span></a>
-   <a class="unit" href="https://www.google.com/maps/search/?api=1&query=Helbor+S%C3%A3o+Vicente+SP" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><b>São Vicente</b><small>Helbor SV</small></span><span class="go">Ver no mapa<svg class="arr"><use href="#i-arrow"/></svg></span></a>
-  </div>
+  <aside class="cta-card" data-reveal>
+   <p class="eyebrow">Agende sua avaliação</p>
+   <h3>Dê o primeiro passo para o seu <em>novo sorriso.</em></h3>
+   <p>Será um prazer cuidar de você. Três passos rápidos e sua mensagem chega pronta no WhatsApp.</p>
+   <button class="btn gold" type="button" data-book data-magnetic><span>Agendar agora</span><svg class="arr"><use href="#i-arrow"/></svg></button>
+  </aside>
  </div>
 </section>
 
 <!-- DÚVIDAS -->
-<section class="band" id="duvidas" style="padding-top:0">
+<section class="sec faq-sec" id="duvidas">
  <div class="in fq">
-  <div><p class="kick" data-reveal>Dúvidas</p><h2 data-split>Perguntas <em>frequentes.</em></h2><p class="lead" data-reveal>Ficou alguma dúvida? Pergunte direto pelo WhatsApp.</p><a class="btn o wa-link" href="#agendar" data-reveal data-magnetic><svg style="color:#25d366"><use href="#i-chat"/></svg><span>Falar com a Dra.</span></a></div>
+  <div><p class="eyebrow" data-reveal>Dúvidas</p><h2 data-split>Perguntas <em>frequentes.</em></h2><p class="lead" data-reveal>Ficou alguma dúvida? Pergunte direto pelo WhatsApp.</p><a class="tlink wa-link" href="#" data-reveal>Falar com a Dra.<svg class="arr"><use href="#i-arrow"/></svg></a></div>
   <div class="faq" data-stagger>
    <details open><summary>O Invisalign dói?<i aria-hidden="true"></i></summary><div class="ans"><p>É comum sentir uma leve pressão nos primeiros dias de cada novo alinhador, sinal de que os dentes estão se movimentando. O desconforto costuma passar em poucos dias.</p></div></details>
    <details><summary>Quanto tempo dura o tratamento ortodôntico?<i aria-hidden="true"></i></summary><div class="ans"><p>Depende da complexidade de cada caso. Na avaliação você recebe o planejamento com o tempo estimado do seu tratamento.</p></div></details>
@@ -357,30 +266,88 @@
   </div>
  </div>
 </section>
-
-<!-- FECHAMENTO -->
-<section class="closing-wrap">
- <div class="in closing" id="closing">
-  <svg class="mark" aria-hidden="true"><use href="#logo"/></svg>
-  <div><h2 data-split>Vamos planejar <em>o seu sorriso?</em></h2><p data-reveal>Agende sua avaliação em Santos ou São Vicente e descubra o tratamento ideal para você.</p></div>
-  <div class="cta" data-reveal><a class="btn r wa-link" href="#agendar" data-magnetic><svg><use href="#i-wa"/></svg><span>Agendar avaliação</span></a></div>
- </div>
-</section>
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer" id="localizacao">
  <div class="in">
-  <div class="ft">
-   <div><a href="#inicio" class="logo"><svg><use href="#logo"/></svg><span><b>FERNANDA SALES</b><small>ORTODONTIA E INVISALIGN</small></span></a><p>Ortodontia, Invisalign, lentes em resina e harmonização orofacial para adultos e crianças.</p></div>
-   <div><h4>Navegação</h4><a class="ul" href="#tratamentos">Tratamentos</a><a class="ul" href="#invisalign">Invisalign</a><a class="ul" href="#sobre">Sobre</a><a class="ul" href="#resultados">Resultados</a></div>
-   <div><h4>Contato</h4><a class="ul wa-link" href="#agendar">(13) 99114-2775</a><a class="ul" href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener">@dra_fernandasales</a><a class="ul" href="#unidades">Santos · São Vicente</a></div>
-   <div><h4>Responsável técnica</h4><p>Dra. Maria Fernanda Sales<br>Cirurgiã-dentista<br>Especialista em Ortodontia<br>CRO/SP 113.099</p></div>
+  <div class="loc" data-stagger>
+   <div class="loc-t"><p class="eyebrow">Localização</p><h2>Onde <em>atendo.</em></h2></div>
+   <a class="unit" href="https://www.google.com/maps/search/?api=1&query=Praiamar+Corporate+Santos+SP" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span><b>Santos</b><small>Praiamar Corporate</small></span><span class="go">Ver no mapa<svg class="arr"><use href="#i-arrow"/></svg></span></a>
+   <a class="unit" href="https://www.google.com/maps/search/?api=1&query=Helbor+S%C3%A3o+Vicente+SP" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span><b>São Vicente</b><small>Helbor SV</small></span><span class="go">Ver no mapa<svg class="arr"><use href="#i-arrow"/></svg></span></a>
   </div>
-  <div class="legal"><span>© <span id="y">2026</span> Dra. Maria Fernanda Sales. Todos os direitos reservados.</span><span>Conteúdo informativo. Indicações e resultados dependem de avaliação individual.</span></div>
+  <div class="ft">
+   <a href="#inicio" class="logo"><svg><use href="#logo"/></svg><span>DRA. MARIA FERNANDA<br>SALES</span></a>
+   <nav class="ft-links" aria-label="Rodapé"><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#resultados">Resultados</a><a href="#conteudos">Conteúdos</a><a href="#localizacao">Localização</a></nav>
+   <div class="ft-social">
+    <a class="soc" href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+    <a class="soc wa-link" href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+    <button class="btn ghost sm" type="button" data-book><span>Agendar avaliação</span><svg class="arr"><use href="#i-arrow"/></svg></button>
+   </div>
+  </div>
+  <div class="legal"><span>© <span id="y">2026</span> Dra. Maria Fernanda Sales · Cirurgiã-dentista · Especialista em Ortodontia · CRO/SP 113.099</span><span>Conteúdo informativo. Indicações e resultados dependem de avaliação individual.</span></div>
  </div>
 </footer>
 
-<a class="wa-float wa-link" id="waFloat" href="#agendar" aria-label="Agendar pelo WhatsApp"><span class="wa-tip">Agendar pelo WhatsApp</span><span class="wa-ic"><svg><use href="#i-wa"/></svg></span></a>
+<a class="wa-float wa-link" id="waFloat" href="#" aria-label="Conversar pelo WhatsApp"><span class="wa-tip">Fale pelo WhatsApp</span><span class="wa-ic"><svg><use href="#i-wa"/></svg></span></a>
+
+<!-- AGENDAMENTO (painel) -->
+<dialog class="drawer" id="bookDlg" aria-labelledby="bookTitle">
+ <form class="wiz" id="wiz" novalidate>
+  <div class="dlg-head"><div><p class="eyebrow">Agendamento</p><h2 id="bookTitle">Agende sua <em>avaliação.</em></h2></div><button type="button" class="dlg-x" data-close aria-label="Fechar agendamento"><svg><use href="#i-close"/></svg></button></div>
+  <ol class="wiz-steps" aria-label="Etapas do agendamento"><li class="on"><span>1</span>Tratamento</li><li><span>2</span>Unidade</li><li><span>3</span>Seus dados</li></ol>
+  <div class="wiz-body" id="wizBody">
+   <fieldset class="wiz-pane on" data-p="0">
+    <legend class="sr">Passo 1 de 3: tratamento</legend>
+    <p class="wiz-q">A consulta é para</p>
+    <div class="seg"><input type="radio" name="quem" id="q1" value="mim" checked><label for="q1">Para mim</label><input type="radio" name="quem" id="q2" value="meu filho(a)"><label for="q2">Para meu filho(a)</label></div>
+    <p class="wiz-q">Qual tratamento interessa?</p>
+    <div class="opts" id="tratOpts"></div>
+    <p class="wiz-err" id="err0" role="alert"></p>
+   </fieldset>
+   <fieldset class="wiz-pane" data-p="1">
+    <legend class="sr">Passo 2 de 3: unidade e período</legend>
+    <p class="wiz-q">Qual unidade fica melhor?</p>
+    <div class="opts">
+     <input type="radio" name="uni" id="u1" value="Santos (Praiamar Corporate)"><label for="u1" class="opt"><svg><use href="#i-pin"/></svg><span><b>Santos</b><small>Praiamar Corporate</small></span></label>
+     <input type="radio" name="uni" id="u2" value="São Vicente (Helbor SV)"><label for="u2" class="opt"><svg><use href="#i-pin"/></svg><span><b>São Vicente</b><small>Helbor SV</small></span></label>
+     <input type="radio" name="uni" id="u3" value="Qualquer uma"><label for="u3" class="opt wide"><svg><use href="#i-check"/></svg><span><b>Qualquer uma</b><small>a que tiver horário antes</small></span></label>
+    </div>
+    <p class="wiz-q">Melhor período</p>
+    <div class="opts three">
+     <input type="radio" name="per" id="p1" value="manhã"><label for="p1" class="opt sm"><svg><use href="#i-sun"/></svg><b>Manhã</b></label>
+     <input type="radio" name="per" id="p2" value="tarde"><label for="p2" class="opt sm"><svg><use href="#i-sunset"/></svg><b>Tarde</b></label>
+     <input type="radio" name="per" id="p3" value="qualquer horário"><label for="p3" class="opt sm"><svg><use href="#i-clock"/></svg><b>Tanto faz</b></label>
+    </div>
+    <p class="wiz-err" id="err1" role="alert"></p>
+   </fieldset>
+   <fieldset class="wiz-pane" data-p="2">
+    <legend class="sr">Passo 3 de 3: seus dados</legend>
+    <div class="fl"><input type="text" id="nome" autocomplete="name" placeholder=" " minlength="2"><label for="nome">Seu nome</label><svg class="ok"><use href="#i-check"/></svg></div>
+    <div class="fl"><textarea id="msg" placeholder=" " rows="3"></textarea><label for="msg">Algo que queira contar? (opcional)</label></div>
+    <div class="sum" id="sum"></div>
+    <p class="wiz-err" id="err2" role="alert"></p>
+   </fieldset>
+  </div>
+  <div class="wiz-foot">
+   <button type="button" class="btn ghost sm" id="wizBack" hidden><svg class="arr l"><use href="#i-left"/></svg><span>Voltar</span></button>
+   <button type="button" class="btn gold" id="wizNext"><span>Continuar</span><svg class="arr"><use href="#i-arrow"/></svg></button>
+   <a class="btn gold wa-send" id="wizSend" href="#" target="_blank" rel="noopener" hidden><svg><use href="#i-wa"/></svg><span>Enviar pelo WhatsApp</span></a>
+  </div>
+  <p class="priv">Você revisa a mensagem no WhatsApp antes de enviar. CRO/SP 113.099</p>
+ </form>
+</dialog>
+
+<!-- TRATAMENTO (detalhe) -->
+<dialog class="modal" id="tratDlg" aria-labelledby="tratTitle">
+ <button type="button" class="dlg-x" data-close aria-label="Fechar"><svg><use href="#i-close"/></svg></button>
+ <div id="tratBody"></div>
+</dialog>
+
+<!-- VÍDEO -->
+<dialog class="modal video" id="vidDlg" aria-label="Vídeo do consultório">
+ <button type="button" class="dlg-x" data-close aria-label="Fechar vídeo"><svg><use href="#i-close"/></svg></button>
+ <video id="modalVid" src="img/clinica.mp4" poster="img/clinica-poster.jpg" controls playsinline preload="none"></video>
+</dialog>
 
 <script src="js/vendor/gsap.min.js" defer></script>
 <script src="js/vendor/ScrollTrigger.min.js" defer></script>
