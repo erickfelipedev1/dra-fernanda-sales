@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Fernanda Sales · Ortodontia</title>
+<meta name="description" content="Dra. Maria Fernanda Sales, cirurgiã-dentista especialista em Ortodontia e Invisalign Doctor. Ortodontia, Invisalign, lentes em resina e harmonização orofacial para adultos e crianças em Santos e São Vicente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, refined: a premium orthodontics and facial aesthetics practice in Santos
+   IDEA her own Instagram identity: navy fields, sand and taupe, thin Raleway with italic accents, the tooth monogram
+   PICTURE her real portrait in the office, framed in an arch; then a before/after slider and the clinic video
+   COLOUR navy #1d2740 field, sand #f1ebe5, taupe #8a7470, rose-gold #c49a86 accent, white
+   TYPE Raleway 300 display with italic accents + Raleway 400/600 text
+   LAYOUT laptop: navy hero, text left, portrait right; phone: text, portrait, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1220);--ink:light-dark(#1b2236,#edeff4);--mut:light-dark(#5e6475,#a9aebb);
+--navy:#1d2740;--navy2:#26324f;--sand:light-dark(#f3eee9,#151b2c);--sand2:light-dark(#e8dfd7,#1d2439);
+--taupe:light-dark(#8a7470,#c4b0aa);--rose:#c49a86;--line:light-dark(#e6ded6,#263049);--card:light-dark(#ffffff,#121828)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 Raleway,'Helvetica Neue',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
+a{color:inherit;text-decoration:none}
+img,video,svg{max-width:100%;display:block}
+h1,h2,h3{font-weight:300;letter-spacing:-.025em;line-height:1.05}
+h1 em,h2 em{font-style:italic;font-weight:400}
+h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+h3{font-size:1.45rem;font-weight:500;letter-spacing:-.01em}
+.band{padding-block:clamp(64px,9vw,120px);padding-inline:max(5vw,16px)}
+.in{max-width:1220px;margin:0 auto}
+.lead{color:var(--mut);font-size:1.1rem;max-width:58ch}
+.kick{display:inline-flex;align-items:center;gap:12px;color:var(--taupe);font-weight:600;font-size:.95rem;margin-bottom:18px}
+.kick::before{content:"";width:36px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:600 .98rem Raleway,sans-serif;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,transform .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.n{background:var(--navy);color:#fff}
+.btn.n:hover{background:var(--navy2);transform:translateY(-2px)}
+.btn.r{background:var(--rose);color:#1d2740}
+.btn.r:hover{background:#d5ae9b;transform:translateY(-2px)}
+.btn.g{border-color:rgba(255,255,255,.35);color:#fff}
+.btn.g:hover{border-color:#fff}
+.btn.o{border-color:var(--line);color:var(--ink)}
+.btn.o:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+
+/* header + hero */
+.top{background:var(--navy);color:#fff}
+header{position:sticky;top:0;z-index:30;background:var(--navy);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:80px;padding-inline:max(5vw,16px);max-width:1320px;margin:0 auto;color:#fff}
+.logo{display:flex;align-items:center;gap:14px}
+.logo svg{width:28px;height:34px;color:#fff}
+.logo b{display:block;font-weight:500;font-size:1.12rem;letter-spacing:.04em;line-height:1.1}
+.logo small{display:block;font-size:.68rem;letter-spacing:.16em;color:#b9bfcd;margin-top:3px}
+.links{display:flex;gap:30px;font-size:.95rem;font-weight:500}
+.links a{color:#c9cede;transition:color .2s}
+.links a:hover{color:#fff}
+.menu{display:none;width:46px;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:none;color:#fff;cursor:pointer}
+.menu svg{width:22px;height:22px;margin:auto}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,80px);align-items:end;padding:clamp(40px,6vw,84px) max(5vw,16px) 0;max-width:1320px;margin:0 auto}
+.hero .txt{padding-bottom:clamp(40px,6vw,96px)}
+.hero h1{font-size:clamp(2.8rem,6.2vw,5.3rem);margin-bottom:26px}
+.hero h1 em{color:#e2c3b4}
+.hero .lead{color:#c9cede;margin-bottom:36px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.creds div{display:flex;gap:12px;align-items:flex-start}
+.creds svg{width:22px;height:22px;color:var(--rose);flex:none;margin-top:2px}
+.creds b{display:block;font-weight:600;font-size:.95rem;line-height:1.3}
+.creds span{color:#a9b0c2;font-size:.82rem}
+.portrait{position:relative;justify-self:end;width:100%;max-width:500px}
+.arch{border-radius:260px 260px 0 0;overflow:hidden;aspect-ratio:5/6;background:#2a3554}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.tag{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;color:#1b2236;border-radius:18px;padding:12px 16px;font-size:.88rem;box-shadow:0 18px 40px -20px rgba(0,0,0,.5)}
+.tag .ic{width:40px;height:40px;border-radius:12px;background:#f3eee9;color:var(--navy);display:grid;place-items:center;flex:none}
+.tag .ic svg{width:20px;height:20px}
+.tag b{display:block;font-weight:700}
+.tag span{color:#6b6f7c;font-size:.8rem}
+.t1{left:-36px;top:30%}
+.t2{right:-20px;bottom:12%}
+
+/* treatments */
+.head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:56px}
+.tx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 28px;transition:transform .25s,border-color .25s}
+.tc:hover{transform:translateY(-4px);border-color:var(--rose)}
+.tc .ic{width:60px;height:60px;border-radius:18px;background:var(--sand);color:var(--ink);display:grid;place-items:center;margin-bottom:24px}
+.tc .ic svg{width:30px;height:30px}
+.tc h3{margin-bottom:10px}
+.tc p{color:var(--mut);font-size:.96rem;flex:1}
+.tc a{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-weight:600;font-size:.92rem;color:var(--taupe)}
+.tc a svg{width:16px;height:16px;transition:transform .2s}
+.tc a:hover svg{transform:translateX(4px)}
+.tc.feat{background:var(--navy);border-color:var(--navy);color:#fff}
+.tc.feat p{color:#c9cede}
+.tc.feat .ic{background:rgba(255,255,255,.1);color:#fff}
+.tc.feat a{color:#e2c3b4}
+
+/* invisalign */
+.inv{background:var(--sand)}
+.iv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.teeth{background:var(--navy);border-radius:28px;aspect-ratio:1;position:relative;overflow:hidden}
+.teeth svg{position:absolute;inset:0;width:100%;height:100%}
+.steps{list-style:none;display:grid;gap:0;margin-top:34px}
+.steps li{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--sand2)}
+.steps li:last-child{border-bottom:1px solid var(--sand2)}
+.steps .d{width:48px;height:48px;border-radius:50%;background:var(--card);display:grid;place-items:center;color:var(--ink)}
+.steps .d svg{width:22px;height:22px}
+.steps b{display:block;font-weight:600;font-size:1.05rem;margin-bottom:2px}
+.steps span{color:var(--mut);font-size:.95rem}
+
+/* about */
+.ab{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(32px,6vw,88px);align-items:center}
+.photos{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:end}
+.photos img{width:100%;object-fit:cover;border-radius:22px}
+.photos .p1{aspect-ratio:3/4.4}
+.photos .p2{aspect-ratio:3/4;margin-bottom:48px}
+.quote{font-size:clamp(1.4rem,2.4vw,1.85rem);font-weight:300;font-style:italic;line-height:1.35;margin:26px 0;padding-left:22px;border-left:2px solid var(--rose)}
+.quote b{font-weight:600;font-style:italic}
+.ab p.body{color:var(--mut);margin-bottom:14px;max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:500}
+.sig{margin-top:26px;font-size:.92rem;color:var(--mut)}
+.sig b{display:block;font-size:1.1rem;color:var(--ink);font-weight:600}
+
+/* before after */
+.ba{background:var(--sand)}
+.bav{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,88px);align-items:center}
+.cmp{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:600/990;max-height:640px;width:100%;justify-self:center;background:#ccc;max-width:440px;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none}
+.cmp .top-img{clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.cmp .handle{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.cmp .handle::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;border-radius:50%;transform:translate(-50%,-50%);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d2740' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 6-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/24px no-repeat;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .lb{position:absolute;top:16px;background:rgba(255,255,255,.92);color:#1d2740;border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600;pointer-events:none}
+.cmp .l1{left:16px}.cmp .l2{right:16px}
+.note{font-size:.84rem;color:var(--mut);margin-top:18px}
+
+/* clinic */
+.clin{background:var(--navy);color:#fff}
+.cl{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,80px);align-items:center}
+.reel{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:9/16;max-height:620px;justify-self:center;width:100%;max-width:350px;background:#111827;border:6px solid #2a3554}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel button{position:absolute;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#1d2740;display:grid;place-items:center;cursor:pointer}
+.reel button svg{width:18px;height:18px}
+.clin .lead{color:#c9cede}
+.clin .kick{color:#e2c3b4}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px}
+.feat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:22px}
+.feat svg{width:26px;height:26px;color:var(--rose);margin-bottom:14px}
+.feat b{display:block;font-weight:600;margin-bottom:4px}
+.feat span{color:#b3b9ca;font-size:.92rem}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.strip img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;width:100%}
+
+/* instagram */
+.ig-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.ctrl{display:flex;gap:10px}
+.ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:border-color .2s}
+.ctrl button:hover{border-color:var(--ink)}
+.ctrl svg{width:20px;height:20px}
+.feed{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.feed::-webkit-scrollbar{display:none}
+.feed a{flex:0 0 clamp(240px,24vw,300px);scroll-snap-align:start;border-radius:18px;overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--sand)}
+.feed img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.feed a:hover img{transform:scale(1.04)}
+
+/* booking */
+.book{background:var(--sand)}
+.bk{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,80px);align-items:start}
+.contact{display:grid;gap:14px;margin-top:32px}
+.contact a,.contact div{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:18px;padding:16px 18px}
+.contact svg{width:24px;height:24px;color:var(--taupe);flex:none}
+.contact b{display:block;font-weight:600}
+.contact span{color:var(--mut);font-size:.9rem}
+form{background:var(--card);border-radius:28px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;border:1px solid var(--line)}
+.fld{display:grid;gap:8px}
+.full{grid-column:1/-1}
+label,.lbl{font-size:.9rem;font-weight:600}
+input[type=text],select,textarea{font:400 16px Raleway,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;width:100%}
+textarea{resize:vertical;min-height:92px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:flex;align-items:center;justify-content:center;min-height:50px;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;font-weight:600;text-align:center;padding:4px 8px;transition:.2s}
+.seg input:checked+label{border-color:var(--navy);background:var(--navy);color:#fff}
+.seg input:focus-visible+label{outline:3px solid var(--rose);outline-offset:2px}
+form .btn{grid-column:1/-1;width:100%}
+.priv{grid-column:1/-1;font-size:.82rem;color:var(--mut);text-align:center}
+
+/* units + faq */
+.units{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.unit{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;border:1px solid var(--line);border-radius:24px;padding:30px;background:var(--card)}
+.unit .ic{width:58px;height:58px;border-radius:18px;background:var(--navy);color:#fff;display:grid;place-items:center}
+.unit .ic svg{width:26px;height:26px}
+.unit h3{margin-bottom:4px}
+.unit p{color:var(--mut)}
+.unit a{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:600;color:var(--taupe);font-size:.94rem}
+.unit a svg{width:16px;height:16px}
+.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,80px)}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-weight:600;font-size:1.06rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:30px;height:30px;flex:none;border-radius:50%;border:1px solid var(--line);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a7470' stroke-width='2'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);margin-top:12px;max-width:62ch}
+
+/* closing + footer */
+.closing{background:var(--navy);color:#fff;border-radius:36px;padding:clamp(40px,7vw,90px);display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;position:relative;overflow:hidden}
+.closing h2{font-size:clamp(2.3rem,5vw,4rem)}
+.closing h2 em{color:#e2c3b4}
+.closing p{color:#c9cede;margin-top:16px;max-width:46ch}
+.closing .cta{justify-content:flex-end}
+.closing .mark{position:absolute;right:-40px;bottom:-60px;width:260px;height:320px;color:rgba(255,255,255,.05);pointer-events:none}
+footer{background:var(--navy);color:#c9cede;margin-top:clamp(64px,9vw,120px);padding:64px max(5vw,16px) 32px;font-size:.92rem}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft h4{color:#fff;font-weight:600;font-size:.95rem;margin-bottom:14px}
+.ft a{display:block;margin-bottom:8px;transition:color .2s}
+.ft a:hover{color:#fff}
+.ft p{line-height:1.7}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;color:#9aa1b4}
+.wa{position:fixed;right:20px;bottom:20px;z-index:40;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.45);transition:transform .2s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:32px;height:32px}
+
+@media(max-width:1060px){
+ .links{display:none}.menu{display:grid}.nav>.btn{display:none}
+ .links.open{display:flex;flex-direction:column;gap:0;position:absolute;top:80px;left:0;right:0;background:var(--navy);padding:6px max(5vw,16px) 18px;border-bottom:1px solid rgba(255,255,255,.1)}
+ .links.open a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#fff}
+ .ft{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+ .hero,.head,.iv,.ab,.bav,.cl,.bk,.fq,.closing{grid-template-columns:minmax(0,1fr)}
+ .hero .txt{padding-bottom:0}
+ .portrait{justify-self:center;max-width:420px}
+ .t1{left:-8px}.t2{right:-8px}
+ .tx{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .units{grid-template-columns:minmax(0,1fr)}
+ .closing .cta{justify-content:flex-start}
+ .teeth{max-width:520px;width:100%;justify-self:center}
+}
+@media(max-width:600px){
+ .logo small{display:none}
+ .creds{grid-template-columns:minmax(0,1fr);gap:14px}
+ .tx,.feats,form,.strip{grid-template-columns:minmax(0,1fr)}
+ .photos .p2{margin-bottom:24px}
+ .unit{grid-template-columns:minmax(0,1fr)}
+ .ft{grid-template-columns:minmax(0,1fr)}
+ .tag{padding:10px 12px;font-size:.8rem}.tag .ic{width:34px;height:34px}
+ .feed a{flex-basis:76%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="logo" viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M2.5 4.5C2.5 2.6 3.6 1.5 5.5 1.5H9.6L12 4.2l2.4-2.7h4.1c1.9 0 3 1.1 3 3V28.5L12 19.6 2.5 28.5Z"/><path d="M2.5 11.5 21.5 28.5M21.5 11.5 2.5 28.5"/></symbol>
+  <symbol id="i-aligner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c0-2 1.5-3 3-3s2 .8 3 .8S10.5 6 12 6s2 .8 3 .8S16.5 6 18 6s3 1 3 3c0 4-2 9-4.5 9-1.6 0-1.7-3-4.5-3s-2.9 3-4.5 3C5 18 3 13 3 9Z"/><path d="M5 9.5c0 3 1.2 6 2.5 6M19 9.5c0 3-1.2 6-2.5 6" opacity=".5"/></symbol>
+  <symbol id="i-brace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="5" height="10" rx="2"/><rect x="9.5" y="7" width="5" height="10" rx="2"/><rect x="16.5" y="7" width="5" height="10" rx="2"/><path d="M2 12h20"/><rect x="4" y="10.5" width="2" height="3" fill="currentColor"/><rect x="11" y="10.5" width="2" height="3" fill="currentColor"/><rect x="18" y="10.5" width="2" height="3" fill="currentColor"/></symbol>
+  <symbol id="i-kid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 8 .4 3 1 4.5 2.2 4.5 1.700 0 1.5-5 4.8-5s3.1 5 4.8 5c1.2 0 1.8-1.5 2.2-4.5.5-3.5 2-5 2-8 0-2.5-1.5-4.5-4-4.5-2 0-3 1-5 1s-3-1-5-1Z"/><path d="M9.5 9.5h.01M14.5 9.5h.01M10 12c1.2 1 2.8 1 4 0"/></symbol>
+  <symbol id="i-veneer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12c1 0 1.5.6 1.5 1.5 0 6-1.5 16.5-7.5 16.5S4.5 10.5 4.5 4.5C4.5 3.6 5 3 6 3Z"/><path d="M8 6.5c.5 3 1.5 6 3 8" opacity=".5"/><path d="M19 2l1 1M21 5h1M17 1v1"/></symbol>
+  <symbol id="i-face" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c4.4 0 7 3.2 7 7.8 0 5.6-3.5 11.200-7 11.2s-7-5.6-7-11.2c0-4.6 2.6-7.8 7-7.8Z"/><path d="M9 10h.01M15 10h.01M9.5 15.5c1.5 1 3.5 1 5 0"/><path d="M12 11v2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6l-8-3Z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M7 12h10"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 13l3-3 3 2 5-5"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 13.5c2.5 3.5 6.5 3.5 9 0M9 9.5h.01M15 9.5h.01"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14 -1.5 7.5L12 19l5 2.5-1.5-7.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="10" r="2.5"/><path d="M17 14.5c2.7.2 4.5 2.2 4.5 5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6.2-8 11-8 11Z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.5-5.2A8.5 8.5 0 1 1 21 12Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 32 32"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.6 6.6 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3Zm0 23.3c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.2 10 10 5.3 16 5.3S26.8 10 26.8 15.8 22 26.3 16 26.3Zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.900.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></symbol>
+ </defs>
+</svg>
+
+<div class="top">
+<header><div class="nav">
+ <a href="#inicio" class="logo" aria-label="Fernanda Sales, Ortodontia e Invisalign"><svg><use href="#logo"/></svg><span><b>FERNANDA SALES</b><small>ORTODONTIA E INVISALIGN</small></span></a>
+ <nav class="links" id="links"><a href="#tratamentos">Tratamentos</a><a href="#invisalign">Invisalign</a><a href="#sobre">Sobre</a><a href="#consultorio">Consultório</a><a href="#unidades">Unidades</a><a href="#duvidas">Dúvidas</a></nav>
+ <a class="btn r wa-link" href="#agendar"><svg><use href="#i-wa"/></svg>Agendar avaliação</a>
+ <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+</div></header>
+
+<section class="hero" id="inicio">
+ <div class="txt">
+  <p class="kick" style="color:#e2c3b4">Santos e São Vicente</p>
+  <h1>Seu sorriso planejado com <em>olhar individual.</em></h1>
+  <p class="lead">Ortodontia, Invisalign, lentes em resina e harmonização orofacial com a Dra. Maria Fernanda Sales. Cada tratamento começa por entender a sua mordida, a sua face e o que realmente incomoda você.</p>
+  <div class="cta">
+   <a class="btn r wa-link" href="#agendar"><svg><use href="#i-wa"/></svg>Agendar avaliação</a>
+   <a class="btn g" href="#tratamentos">Ver tratamentos<svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="creds">
+   <div><svg><use href="#i-award"/></svg><span><b>Especialista em Ortodontia</b><span>Cirurgiã-dentista</span></span></div>
+   <div><svg><use href="#i-aligner"/></svg><span><b>Invisalign Doctor</b><span>Alinhadores transparentes</span></span></div>
+   <div><svg><use href="#i-users"/></svg><span><b>Adultos e crianças</b><span>CRO/SP 113.099</span></span></div>
+  </div>
+ </div>
+ <div class="portrait">
+  <div class="arch"><img src="img/dra-fernanda.jpg" alt="Dra. Maria Fernanda Sales sorrindo em seu consultório" width="708" height="708" fetchpriority="high"></div>
+  <div class="tag t1"><span class="ic"><svg><use href="#i-aligner"/></svg></span><div><b>Invisalign Doctor</b><span>planejamento digital</span></div></div>
+  <div class="tag t2"><span class="ic"><svg><use href="#i-award"/></svg></span><div><b>Especialista</b><span>em Ortodontia</span></div></div>
+ </div>
+</section>
+</div>
+
+<main>
+<section class="band" id="tratamentos"><div class="in">
+ <div class="head">
+  <div><p class="kick">Tratamentos</p><h2>Função, saúde e estética <em>no mesmo plano.</em></h2></div>
+  <p class="lead">Do alinhamento dos dentes ao equilíbrio do rosto, cada indicação parte de uma avaliação completa. Nada de protocolo pronto.</p>
+ </div>
+ <div class="tx">
+  <article class="tc feat"><div class="ic"><svg><use href="#i-aligner"/></svg></div><h3>Invisalign</h3><p>Alinhadores transparentes e removíveis, planejados digitalmente. Discretos no dia a dia e confortáveis para comer e escovar.</p><a href="#agendar" data-t="Invisalign">Agendar avaliação<svg><use href="#i-arrow"/></svg></a></article>
+  <article class="tc"><div class="ic"><svg><use href="#i-brace"/></svg></div><h3>Aparelho ortodôntico</h3><p>Correção de dentes desalinhados e da mordida com aparelho, com acompanhamento de especialista em cada manutenção.</p><a href="#agendar" data-t="Aparelho ortodôntico">Agendar avaliação<svg><use href="#i-arrow"/></svg></a></article>
+  <article class="tc"><div class="ic"><svg><use href="#i-kid"/></svg></div><h3>Ortodontia infantil</h3><p>Avaliação do crescimento e da mordida das crianças para tratar cedo o que pode ser corrigido na fase certa.</p><a href="#agendar" data-t="Ortodontia infantil">Agendar avaliação<svg><use href="#i-arrow"/></svg></a></article>
+  <article class="tc"><div class="ic"><svg><use href="#i-veneer"/></svg></div><h3>Lentes em resina</h3><p>Ajuste de forma, cor e proporção dos dentes, feito em consultório e planejado para combinar com o seu rosto.</p><a href="#agendar" data-t="Lentes em resina">Agendar avaliação<svg><use href="#i-arrow"/></svg></a></article>
+  <article class="tc"><div class="ic"><svg><use href="#i-face"/></svg></div><h3>Harmonização orofacial</h3><p>Toxina botulínica, preenchimento e microagulhamento, indicados a partir da sua anatomia, musculatura e movimentos.</p><a href="#agendar" data-t="Harmonização orofacial">Agendar avaliação<svg><use href="#i-arrow"/></svg></a></article>
+  <article class="tc"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Prevenção</h3><p>Selantes, cuidado com a sensibilidade e orientação de higiene, para cuidar antes de sentir dor.</p><a href="#agendar" data-t="Prevenção e avaliação geral">Agendar avaliação<svg><use href="#i-arrow"/></svg></a></article>
+ </div>
+</div></section>
+
+<section class="band inv" id="invisalign"><div class="in iv">
+ <div class="teeth">
+  <svg viewBox="0 0 500 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de arcada dentária com alinhador transparente">
+   <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e1d8"/></linearGradient>
+    <linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#cfe0f5" stop-opacity=".25"/></linearGradient>
+   </defs>
+   <rect width="500" height="500" fill="#1d2740"/>
+   <circle cx="250" cy="260" r="200" fill="#26324f"/>
+   <circle cx="250" cy="260" r="140" fill="none" stroke="#c49a86" stroke-opacity=".35" stroke-dasharray="2 8"/>
+   <path d="M90 330C90 200 160 120 250 120s160 80 160 210" fill="none" stroke="#c98a8a" stroke-width="44" stroke-linecap="round" opacity=".55"/>
+   <g id="arch"></g>
+   <g id="alig"></g>
+   <g transform="translate(330 380)"><rect width="128" height="56" rx="28" fill="#ffffff"/><text x="64" y="35" text-anchor="middle" font-family="Raleway" font-weight="600" font-size="16" fill="#1d2740">Alinhador</text></g>
+   <path d="M360 380 330 338" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="3 4"/>
+  </svg>
+ </div>
+ <div>
+  <p class="kick">Invisalign Doctor</p>
+  <h2>Alinhar os dentes sem <em>mudar sua rotina.</em></h2>
+  <p class="lead" style="margin-top:18px">Os alinhadores Invisalign são transparentes e removíveis. Você tira para comer e escovar, e o planejamento digital mostra o caminho de cada dente antes de começar.</p>
+  <ol class="steps">
+   <li><span class="d"><svg><use href="#i-scan"/></svg></span><div><b>Avaliação e registros</b><span>Análise do sorriso, da mordida e da face, com fotos e exames.</span></div></li>
+   <li><span class="d"><svg><use href="#i-plan"/></svg></span><div><b>Planejamento digital</b><span>Simulação do movimento dos dentes, que você vê antes de iniciar.</span></div></li>
+   <li><span class="d"><svg><use href="#i-swap"/></svg></span><div><b>Troca dos alinhadores</b><span>Uso de cerca de 22 horas por dia e trocas programadas, com consultas de acompanhamento.</span></div></li>
+   <li><span class="d"><svg><use href="#i-smile"/></svg></span><div><b>Contenção</b><span>Ao final, a contenção mantém o resultado conquistado.</span></div></li>
+  </ol>
+ </div>
+</div></section>
+
+<section class="band" id="sobre"><div class="in ab">
+ <div class="photos">
+  <img class="p1" src="img/atendimento.jpg" alt="Dra. Fernanda Sales conversando com paciente no consultório">
+  <img class="p2" src="img/avaliacao.jpg" alt="Dra. Fernanda Sales realizando avaliação facial">
+ </div>
+ <div>
+  <p class="kick">Sobre a Dra.</p>
+  <h2>Dra. Maria <em>Fernanda Sales</em></h2>
+  <p class="quote">“Não quero só corrigir o que você vê no espelho. Cuidar da sua mordida e do seu sorriso influencia <b>sua mastigação, sua postura e a sua confiança.</b>”</p>
+  <p class="body">Cirurgiã-dentista especialista em Ortodontia e Invisalign Doctor, atende adultos e crianças em Santos e São Vicente.</p>
+  <p class="body">Na harmonização, a avaliação não começa pela pergunta “quanto de produto você quer?”. Começa por observar sua anatomia, sua musculatura, seus movimentos e aquilo que realmente incomoda você.</p>
+  <div class="chips"><span>Ortodontia</span><span>Invisalign</span><span>Lentes em resina</span><span>Harmonização orofacial</span><span>Adultos e crianças</span></div>
+  <p class="sig"><b>Dra. Maria Fernanda Sales</b>Cirurgiã-dentista · CRO/SP 113.099</p>
+ </div>
+</div></section>
+
+<section class="band ba"><div class="in bav">
+ <div>
+  <p class="kick">Resultado</p>
+  <h2>Naturalidade que <em>respeita o seu rosto.</em></h2>
+  <p class="lead" style="margin-top:18px">Arraste a linha para comparar antes e depois imediato de uma harmonização. Produto, quantidade e regiões são definidos para cada paciente.</p>
+  <p class="note">Imagens de paciente real. Os resultados variam de pessoa para pessoa.</p>
+ </div>
+ <div class="cmp" id="cmp">
+  <img src="img/depois.jpg" alt="Depois imediato da harmonização">
+  <img class="top-img" src="img/antes.jpg" alt="Antes da harmonização">
+  <span class="lb l1">Antes</span><span class="lb l2">Depois imediato</span>
+  <span class="handle"></span>
+  <input type="range" id="cmpr" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+ </div>
+</div></section>
+
+<section class="band clin" id="consultorio"><div class="in cl">
+ <div class="reel">
+  <video id="vid" src="img/clinica.mp4" poster="img/clinica-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do consultório e de atendimentos"></video>
+  <button id="vbtn" aria-label="Pausar vídeo"><svg><use href="#i-pause"/></svg></button>
+ </div>
+ <div>
+  <p class="kick">O consultório</p>
+  <h2>Um atendimento que <em>repara em você.</em></h2>
+  <p class="lead" style="margin-top:18px">Ambiente moderno e acolhedor, com tempo para ouvir, explicar cada etapa e acompanhar você depois do tratamento.</p>
+  <div class="feats">
+   <div class="feat"><svg><use href="#i-eye"/></svg><b>Avaliação completa</b><span>Sorriso, mordida e face analisados em conjunto.</span></div>
+   <div class="feat"><svg><use href="#i-heart"/></svg><b>Atendimento acolhedor</b><span>Explicações claras e decisões tomadas com você.</span></div>
+   <div class="feat"><svg><use href="#i-plan"/></svg><b>Planejamento digital</b><span>Tecnologia para prever e acompanhar o tratamento.</span></div>
+   <div class="feat"><svg><use href="#i-chat"/></svg><b>Acompanhamento próximo</b><span>Retornos programados e contato direto pelo WhatsApp.</span></div>
+  </div>
+  <div class="strip">
+   <img src="img/consultorio.jpg" alt="Cadeira odontológica do consultório com vista para a cidade">
+   <img src="img/recepcao.jpg" alt="Dra. Fernanda Sales recebendo paciente no consultório">
+  </div>
+ </div>
+</div></section>
+
+<section class="band"><div class="in">
+ <div class="ig-head">
+  <div><p class="kick">No Instagram</p><h2>Conteúdo para cuidar <em>do seu sorriso.</em></h2></div>
+  <div class="ctrl"><button id="prev" aria-label="Anterior"><svg><use href="#i-left"/></svg></button><button id="next" aria-label="Próximo"><svg><use href="#i-arrow"/></svg></button></div>
+ </div>
+ <div class="feed" id="feed" tabindex="0" aria-label="Publicações do Instagram"></div>
+ <a class="btn o" style="margin-top:32px" href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Seguir @dra_fernandasales</a>
+</div></section>
+
+<section class="band book" id="agendar"><div class="in bk">
+ <div>
+  <p class="kick">Agendamento</p>
+  <h2>Agende sua <em>avaliação.</em></h2>
+  <p class="lead" style="margin-top:18px">Escolha o tratamento e a unidade. Sua mensagem chega pronta no WhatsApp da Dra. Fernanda para confirmar o melhor horário.</p>
+  <div class="contact">
+   <a class="wa-link" href="#agendar"><svg><use href="#i-chat"/></svg><span><b>(13) 99114-2775</b><span>WhatsApp</span></span></a>
+   <a href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span><b>@dra_fernandasales</b><span>Instagram</span></span></a>
+   <div><svg><use href="#i-pin"/></svg><span><b>Santos e São Vicente</b><span>Praiamar Corporate e Helbor SV</span></span></div>
+  </div>
+ </div>
+ <form id="form" novalidate>
+  <div class="fld full"><label for="nome">Seu nome</label><input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></div>
+  <div class="fld full"><span class="lbl">A consulta é para</span>
+   <div class="seg"><input type="radio" name="quem" id="q1" value="mim" checked><label for="q1">Para mim</label><input type="radio" name="quem" id="q2" value="meu filho(a)"><label for="q2">Para meu filho(a)</label></div></div>
+  <div class="fld"><label for="trat">Tratamento</label>
+   <select id="trat"><option>Invisalign</option><option>Aparelho ortodôntico</option><option>Ortodontia infantil</option><option>Lentes em resina</option><option>Harmonização orofacial</option><option>Prevenção e avaliação geral</option><option>Ainda não sei</option></select></div>
+  <div class="fld"><label for="uni">Unidade</label>
+   <select id="uni"><option>Santos (Praiamar Corporate)</option><option>São Vicente (Helbor SV)</option><option>Qualquer uma</option></select></div>
+  <div class="fld full"><span class="lbl">Melhor período</span>
+   <div class="seg"><input type="radio" name="per" id="p1" value="manhã" checked><label for="p1">Manhã</label><input type="radio" name="per" id="p2" value="tarde"><label for="p2">Tarde</label></div></div>
+  <div class="fld full"><label for="msg">Algo que queira contar? <span style="font-weight:400;color:var(--mut)">(opcional)</span></label><textarea id="msg" placeholder="Ex.: quero alinhar os dentes de cima"></textarea></div>
+  <a class="btn n" id="send" href="#agendar" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enviar pelo WhatsApp</a>
+  <p class="priv">Você revisa a mensagem no WhatsApp antes de enviar.</p>
+ </form>
+</div></section>
+
+<section class="band" id="unidades"><div class="in">
+ <div class="head"><div><p class="kick">Unidades</p><h2>Onde <em>atendo.</em></h2></div><p class="lead">Duas unidades na Baixada Santista. Escolha a mais próxima de você no agendamento.</p></div>
+ <div class="units">
+  <div class="unit"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><h3>Santos</h3><p>Praiamar Corporate</p><a href="https://www.google.com/maps/search/?api=1&query=Praiamar+Corporate+Santos+SP" target="_blank" rel="noopener">Ver no mapa<svg><use href="#i-arrow"/></svg></a></div></div>
+  <div class="unit"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><h3>São Vicente</h3><p>Helbor SV</p><a href="https://www.google.com/maps/search/?api=1&query=Helbor+S%C3%A3o+Vicente+SP" target="_blank" rel="noopener">Ver no mapa<svg><use href="#i-arrow"/></svg></a></div></div>
+ </div>
+</div></section>
+
+<section class="band" id="duvidas" style="padding-top:0"><div class="in fq">
+ <div><p class="kick">Dúvidas</p><h2>Perguntas <em>frequentes.</em></h2><p class="lead" style="margin-top:18px">Ficou alguma dúvida? Pergunte direto pelo WhatsApp.</p><a class="btn o wa-link" style="margin-top:26px" href="#agendar"><svg style="color:#25d366"><use href="#i-chat"/></svg>Falar com a Dra.</a></div>
+ <div>
+  <details open><summary>O Invisalign dói?</summary><p>É comum sentir uma leve pressão nos primeiros dias de cada novo alinhador, sinal de que os dentes estão se movimentando. O desconforto costuma passar em poucos dias.</p></details>
+  <details><summary>Quanto tempo dura o tratamento ortodôntico?</summary><p>Depende da complexidade de cada caso. Na avaliação você recebe o planejamento com o tempo estimado do seu tratamento.</p></details>
+  <details><summary>Quantas horas por dia preciso usar o alinhador?</summary><p>O recomendado é cerca de 22 horas por dia, retirando apenas para comer, beber algo além de água e escovar os dentes.</p></details>
+  <details><summary>Com que idade levar a criança ao ortodontista?</summary><p>A recomendação é uma primeira avaliação ortodôntica por volta dos 7 anos. Nessa fase dá para acompanhar o crescimento e tratar cedo alguns problemas de mordida.</p></details>
+  <details><summary>Lentes em resina desgastam os dentes?</summary><p>Na maioria dos casos o desgaste é mínimo ou nenhum. A resina é aplicada no consultório e pode ser reparada quando necessário. A indicação depende da avaliação.</p></details>
+  <details><summary>Quanto tempo dura a toxina botulínica?</summary><p>Em média de 4 a 6 meses, variando conforme o organismo, a região tratada e os hábitos de cada pessoa.</p></details>
+ </div>
+</div></section>
+
+<section style="padding-inline:max(5vw,16px)"><div class="in closing">
+ <svg class="mark" aria-hidden="true"><use href="#logo"/></svg>
+ <div><h2>Vamos planejar <em>o seu sorriso?</em></h2><p>Agende sua avaliação em Santos ou São Vicente e descubra o tratamento ideal para você.</p></div>
+ <div class="cta"><a class="btn r wa-link" href="#agendar"><svg><use href="#i-wa"/></svg>Agendar avaliação</a></div>
+</div></section>
+</main>
+
+<footer><div class="in">
+ <div class="ft">
+  <div><a href="#inicio" class="logo" style="margin-bottom:18px;color:#fff"><svg><use href="#logo"/></svg><span><b>FERNANDA SALES</b><small>ORTODONTIA E INVISALIGN</small></span></a><p>Ortodontia, Invisalign, lentes em resina e harmonização orofacial para adultos e crianças.</p></div>
+  <div><h4>Tratamentos</h4><a href="#invisalign">Invisalign</a><a href="#tratamentos">Ortodontia</a><a href="#tratamentos">Lentes em resina</a><a href="#tratamentos">Harmonização</a></div>
+  <div><h4>Contato</h4><a class="wa-link" href="#agendar">(13) 99114-2775</a><a href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener">@dra_fernandasales</a><a href="#unidades">Santos · São Vicente</a></div>
+  <div><h4>Responsável técnica</h4><p>Dra. Maria Fernanda Sales<br>Cirurgiã-dentista<br>Especialista em Ortodontia<br>CRO/SP 113.099</p></div>
+ </div>
+ <div class="legal"><span>© <span id="y">2026</span> Dra. Maria Fernanda Sales. Todos os direitos reservados.</span><span>Conteúdo informativo. Indicações e resultados dependem de avaliação individual.</span></div>
+</div></footer>
+
+<a class="wa wa-link" href="#agendar" aria-label="Conversar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+{
+const WA = "5513991142775";
+const link = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const base = "Olá, Dra. Fernanda! Vim pelo site e gostaria de agendar uma avaliação.";
+document.querySelectorAll(".wa-link").forEach(a=>{a.href=link(base);a.target="_blank";a.rel="noopener"});
+
+// menu
+const menu=document.getElementById("menu"),links=document.getElementById("links");
+menu.addEventListener("click",()=>{const o=links.classList.toggle("open");menu.setAttribute("aria-expanded",o)});
+links.addEventListener("click",e=>{if(e.target.tagName==="A"){links.classList.remove("open");menu.setAttribute("aria-expanded",false)}});
+
+// arcada com alinhador
+const arch=document.getElementById("arch"),alig=document.getElementById("alig");
+const N=12,cx=250,cy=340,rx=150,ry=200;
+let t="",a="";
+for(let i=0;i<N;i++){
+ const th=Math.PI*(1-(i+.5)/N), x=cx+rx*Math.cos(th), y=cy-ry*Math.sin(th);
+ const k=Math.abs(i-(N-1)/2), w=k<1?34:k<2?28:k<3?26:30, h=k<1?44:k<2?38:k<3?40:34;
+ const rot=(th*180/Math.PI)-90;
+ t+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(-rot).toFixed(1)})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="${w/2.6}" fill="url(#tg)"/><rect x="${-w/2+4}" y="${-h/2+4}" width="${w/3}" height="${h-14}" rx="4" fill="#fff" opacity=".7"/></g>`;
+ a+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(-rot).toFixed(1)})"><rect x="${-w/2-5}" y="${-h/2-5}" width="${w+10}" height="${h+10}" rx="${w/2.2}" fill="url(#ag)" stroke="#ffffff" stroke-opacity=".8" stroke-width="1.5"/></g>`;
+}
+arch.innerHTML=t;
+alig.innerHTML=a;
+
+// antes e depois
+const cmp=document.getElementById("cmp"),r=document.getElementById("cmpr");
+const setP=v=>cmp.style.setProperty("--p",v+"%");
+r.addEventListener("input",()=>setP(r.value));setP(r.value);
+
+// vídeo
+const v=document.getElementById("vid"),vb=document.getElementById("vbtn");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}
+const sync=()=>{vb.innerHTML=`<svg><use href="#i-${v.paused?"play":"pause"}"/></svg>`;vb.setAttribute("aria-label",v.paused?"Reproduzir vídeo":"Pausar vídeo")};
+vb.addEventListener("click",()=>{v.paused?v.play().catch(()=>{}):v.pause()});
+v.addEventListener("play",sync);v.addEventListener("pause",sync);sync();
+
+// instagram
+const posts=[["post2","Contexto e duração do sintoma importam"],["post4","Seu dente dói quando você toma algo gelado?"],["post3","Cárie ou problema no dente"],["post9","Selante não é restauração"],["post13","Avaliação antes da toxina botulínica"],["post6","Como funciona o microagulhamento"],["post12","Escovação e fio dental"],["post16","Não quero só corrigir o que você vê no espelho"]];
+const feed=document.getElementById("feed");
+feed.innerHTML=posts.map(([f,alt])=>`<a href="https://www.instagram.com/dra_fernandasales" target="_blank" rel="noopener"><img src="img/${f}.jpg" alt="${alt}"></a>`).join("");
+const step=d=>{const c=feed.firstElementChild;feed.scrollBy({left:d*(c.offsetWidth+18),behavior:"smooth"})};
+document.getElementById("prev").addEventListener("click",()=>step(-1));
+document.getElementById("next").addEventListener("click",()=>step(1));
+feed.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+
+// formulário
+const f=document.getElementById("form"),send=document.getElementById("send");
+const val=id=>document.getElementById(id).value.trim();
+const build=()=>{
+ const nome=val("nome"),quem=f.querySelector("[name=quem]:checked").value,per=f.querySelector("[name=per]:checked").value,msg=val("msg");
+ let txt=`Olá, Dra. Fernanda! ${nome?`Meu nome é ${nome}. `:""}Vim pelo site e gostaria de agendar uma avaliação para ${quem}.\n\nTratamento: ${val("trat")}\nUnidade: ${val("uni")}\nMelhor período: ${per}`;
+ if(msg)txt+=`\n\n${msg}`;
+ send.href=link(txt);
+};
+f.addEventListener("input",build);f.addEventListener("change",build);build();
+f.addEventListener("submit",e=>e.preventDefault());
+document.querySelectorAll("[data-t]").forEach(a=>a.addEventListener("click",()=>{document.getElementById("trat").value=a.dataset.t;build()}));
+document.getElementById("y").textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
